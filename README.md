@@ -1,6 +1,6 @@
 # YZ Üretimi Kodun Kırılma Noktası Analizi
 
-Yazılım Mühendisliği dersi, YZ Destekli Teknik Rapor ödevi (Konu 1: Adversarial QA).
+Bilimsel Araştırma Yöntemleri dersi, YZ Destekli Teknik Rapor ödevi (Konu 1: Adversarial QA).
 
 Gemini'ye tek istemle yazdırılan bir sipariş servisi; eşzamanlılık, ağ kopması,
 saat dilimi ve sınır değer senaryolarıyla test edildi, bulunan hatalar düzeltildi.
